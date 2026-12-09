@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-unused-vars -- doPost lo llama Google Apps Script */
 // Pega este código en Extensiones → Apps Script de tu hoja de Google.
 // Después: Implementar → Nueva implementación → Aplicación web
 //   · Ejecutar como: yo   · Quién tiene acceso: cualquier usuario

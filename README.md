@@ -45,7 +45,7 @@ El borrador de respuesta que llega en el correo interno se monta en `src/lib/ema
 
 ## Logos, foto y vídeo
 
-- **Logos**: copia `badge.png` y `mark.png` en `public/brand/` y pon `logo.disponible = true` en `src/content/site.ts`. Mientras tanto se ve un logo provisional.
+- **Logos**: la insignia circular está en `public/brand/badge.png` (también genera el icono de la pestaña y la imagen para redes). Para cambiarla, sustituye ese archivo (PNG cuadrado con fondo transparente, 512 px).
 - **Foto de portada**: guarda la foto de la Serra de Tramuntana como `public/images/hero-tramuntana.jpg` (1920 px de ancho como máximo) y pon `portada.imagen.disponible = true`. Next.js genera AVIF/WebP automáticamente. El crédito aparece en el pie. Candidata: [Markus Voetter en Unsplash](https://unsplash.com/photos/silhouette-photo-of-mountain-f6FdIjVW5ow) (comprueba la licencia antes de usarla).
 - **Vídeo de portada**: guarda `public/video/hero.mp4` (corto, silenciado, comprimido) y pon `portada.video.disponible = true`. Usa la foto como póster y respeta "reducir movimiento".
 - **Fotos de servicios**: añade `imagen: "/images/yates.jpg"` (etc.) en `src/content/servicios.ts`.

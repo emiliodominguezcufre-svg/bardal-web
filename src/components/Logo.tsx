@@ -2,16 +2,17 @@ import Image from "next/image";
 import { empresa, logo } from "@/content/site";
 
 // Mientras no estén los archivos de logo en /public/brand/, se muestra una versión provisional.
-export function Logo({ variante = "claro" }: { variante?: "claro" | "oscuro" }) {
+export function Logo({ variante = "claro", tamano = 64 }: { variante?: "claro" | "oscuro"; tamano?: number }) {
   if (logo.disponible) {
     return (
       <Image
         src={logo.badge}
         alt={empresa.nombre}
-        width={48}
-        height={48}
-        className="h-12 w-12"
-        preload
+        width={tamano}
+        height={tamano}
+        style={{ width: tamano, height: tamano }}
+        className="rounded-full"
+        preload={tamano < 80}
       />
     );
   }

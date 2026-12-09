@@ -1,10 +1,14 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
 
 export const alt = "Bardal Transportes · No vendemos kilómetros. Vendemos tranquilidad y gestión.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-export default function OgImage() {
+export default async function OgImage() {
+  const badge = await readFile(join(process.cwd(), "public/brand/badge.png"));
+  const badgeSrc = `data:image/png;base64,${badge.toString("base64")}`;
   return new ImageResponse(
     (
       <div
@@ -21,23 +25,7 @@ export default function OgImage() {
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
-          <div
-            style={{
-              width: 72,
-              height: 72,
-              borderRadius: 36,
-              background: "#2F7A72",
-              border: "3px solid #5CD0B6",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              fontSize: 40,
-              fontWeight: 700,
-            }}
-          >
-            B
-          </div>
-          <div style={{ fontSize: 36, fontWeight: 700 }}>Bardal Transportes</div>
+          <img src={badgeSrc} width={140} height={140} alt="" />
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ fontSize: 64, fontWeight: 700, lineHeight: 1.1, maxWidth: 950 }}>

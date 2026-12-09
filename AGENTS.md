@@ -35,7 +35,7 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 - Citroën Jumper L2H2: medidas útiles y carga máxima.
 - Furgoneta 3.000 kg con rampa: medidas y modelo.
 - Furgoneta 3.500 kg: sistema de carga trasero, medidas y modelo.
-- Logos `badge.png` y `mark.png` (hay un logo provisional).
+- Logo horizontal `mark.png` (la insignia circular ya está en `public/brand/badge.png`).
 - Foto de portada (no se pudo descargar; hay un fondo de marca provisional).
 - Fotos reales de servicios y furgonetas (hay ilustraciones SVG provisionales).
 - Dominio definitivo (`NEXT_PUBLIC_SITE_URL`).

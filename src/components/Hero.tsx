@@ -28,7 +28,7 @@ function FondoProvisional() {
 export function Hero() {
   const { imagen, video } = portada;
   return (
-    <section id="inicio" className="relative isolate overflow-hidden bg-verde-oscuro pt-16">
+    <section id="inicio" className="relative isolate overflow-hidden bg-verde-oscuro pt-20">
       <div className="absolute inset-0 -z-10">
         {video.disponible ? (
           <HeroVideo src={video.src} poster={video.poster} />
@@ -50,7 +50,7 @@ export function Hero() {
         <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-fondo-oscuro/60 to-transparent lg:hidden" />
       </div>
 
-      <div className="contenedor grid min-h-[calc(88svh-4rem)] items-center gap-10 py-14 lg:grid-cols-[1.35fr_1fr] lg:py-20">
+      <div className="contenedor grid min-h-[calc(88svh-5rem)] items-center gap-10 py-14 lg:grid-cols-[1.35fr_1fr] lg:py-20">
         <div className="max-w-2xl">
           <h1 className="text-4xl leading-[1.08] font-bold tracking-tight text-balance text-white sm:text-5xl lg:text-6xl">
             {portada.titular}

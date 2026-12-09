@@ -28,11 +28,11 @@ export const seo = {
     "Transporte express entre Palma de Mallorca y la península, en los dos sentidos. Una furgoneta solo para tu carga, sin grupaje. Yates, villas de lujo, eventos y más. Pide presupuesto.",
 };
 
-// Logos. Cuando estén los archivos en /public/brand/, pon `disponible: true`.
+// Logos en /public/brand/. Con `disponible: false` se muestra un logo provisional.
 export const logo = {
-  disponible: false,
+  disponible: true,
   badge: "/brand/badge.png", // insignia circular (cabecera oscura y pie)
-  mark: "/brand/mark.png", // versión horizontal con fondo transparente
+  mark: "/brand/mark.png", // versión horizontal con fondo transparente (pendiente)
 };
 
 export const nav = [

@@ -24,7 +24,7 @@ export function Header({ inicio = "" }: { inicio?: string }) {
       >
         Saltar al contenido
       </a>
-      <div className="contenedor flex h-16 items-center justify-between gap-4">
+      <div className="contenedor flex h-20 items-center justify-between gap-4">
         <a href={`${inicio}#inicio`} className="rounded-lg">
           <Logo />
         </a>

@@ -8,7 +8,7 @@ export function Footer() {
     <footer className="bg-fondo-oscuro text-white/80">
       <div className="contenedor grid gap-10 py-14 md:grid-cols-3">
         <div>
-          <Logo />
+          <Logo tamano={112} />
           <p className="mt-4 max-w-xs text-base">{empresa.lema}</p>
         </div>
         <div>
