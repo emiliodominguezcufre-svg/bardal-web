@@ -1,26 +1,75 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-verde-oscuro: #0e2a30;
+  --color-fondo-oscuro: #0a1d22;
+  --color-marca: #2f7a72;
+  --color-menta: #5cd0b6;
+  --color-suave: #eaf3f1;
+  --color-linea: #d3dedd;
+  --color-secundario: #2e4a50;
+
+  --font-sans: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+  body {
+    @apply bg-white text-verde-oscuro antialiased;
+    font-family: var(--font-sans);
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-menta);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  .bg-suave :focus-visible,
+  .bg-white :focus-visible {
+    outline-color: var(--color-marca);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@utility contenedor {
+  @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+}
+@utility btn {
+  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-5 py-3 text-base font-semibold transition-colors;
+}
+@utility btn-menta {
+  @apply btn bg-menta text-verde-oscuro hover:bg-[#7adcc5];
+}
+@utility btn-marca {
+  @apply btn bg-marca text-white hover:bg-[#276861] disabled:opacity-60;
+}
+@utility btn-borde-claro {
+  @apply btn border border-white/40 text-white hover:bg-white/10;
+}
+@utility btn-borde {
+  @apply btn border border-marca text-marca hover:bg-suave;
+}
+@utility campo {
+  @apply mt-1.5 block min-h-11 w-full rounded-lg border border-linea bg-white px-3.5 py-2.5 text-base text-verde-oscuro placeholder:text-secundario/60 focus:border-marca;
+  &[aria-invalid="true"] {
+    @apply border-red-700;
+  }
+}
+@utility etiqueta {
+  @apply block text-sm font-semibold text-verde-oscuro;
+}
+@utility error-campo {
+  @apply mt-1 text-sm text-red-700;
 }
