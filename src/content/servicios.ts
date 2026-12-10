@@ -6,7 +6,9 @@ export type ServicioPremium = {
   titular: string;
   vinetas: [string, string, string];
   // Imagen opcional. Si no existe, se muestra una ilustración de marca.
+  // Las actuales son imágenes de referencia generadas con IA.
   imagen?: string;
+  alt?: string;
   servicioFormulario: string;
 };
 
@@ -25,6 +27,8 @@ export const serviciosPremium: ServicioPremium[] = [
       "Entrega en la marina o el puerto que indiques",
       "Una furgoneta solo para tu pedido",
     ],
+    imagen: "/images/servicio-yates.jpg",
+    alt: "Dos operarios cargan una hélice y repuestos náuticos en una furgoneta en un astillero, con un yate en varadero al fondo",
     servicioFormulario: "Yates",
   },
   {
@@ -36,6 +40,8 @@ export const serviciosPremium: ServicioPremium[] = [
       "Entrega con cita en la villa",
       "Desmontaje o elevador: aparte y por escrito",
     ],
+    imagen: "/images/servicio-villas.jpg",
+    alt: "Dos operarios entregan un sofá protegido con mantas en una villa mallorquina de piedra",
     servicioFormulario: "Villas de lujo",
   },
   {
@@ -47,6 +53,8 @@ export const serviciosPremium: ServicioPremium[] = [
       "Hora de entrega acordada contigo",
       "Salida con margen antes del montaje",
     ],
+    imagen: "/images/servicio-eventos.jpg",
+    alt: "Operarios descargan cajas de transporte, truss e iluminación junto a una carpa de evento",
     servicioFormulario: "Eventos",
   },
 ];
@@ -58,21 +66,29 @@ export const tambienTransportamos = {
       titulo: "Maquinaria",
       texto: "Equipos que caben en la furgoneta, con entrega acordada.",
       servicioFormulario: "Maquinaria",
+      imagen: "/images/servicio-maquinaria.jpg",
+      alt: "Operarios suben una máquina sobre palé por la rampa de una furgoneta",
     },
     {
       titulo: "Cocinas / fabricantes",
       texto: "Envíos periódicos de muebles y cocinas a la península.",
       servicioFormulario: "Cocinas (fabricantes)",
+      imagen: "/images/servicio-cocinas.jpg",
+      alt: "Operarios cargan módulos de cocina embalados en una furgoneta",
     },
     {
       titulo: "Servicios sociales",
       texto: "Traslado de objetos de un lugar a otro para empresas privadas contratadas por ayuntamientos.",
       servicioFormulario: "Servicios sociales",
+      imagen: "/images/servicio-sociales.jpg",
+      alt: "Operarios cargan cajas y una silla protegida en una furgoneta en una calle de Palma",
     },
     {
       titulo: "Material médico",
       texto: "Camillas, maquinaria especial y otro material sanitario, con entrega exclusiva.",
       servicioFormulario: "Material médico",
+      imagen: "/images/servicio-medico.jpg",
+      alt: "Operarios llevan una camilla nueva protegida hacia una furgoneta en la entrada de una clínica",
     },
   ],
 };

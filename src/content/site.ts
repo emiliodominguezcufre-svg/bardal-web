@@ -82,6 +82,9 @@ export const embalaje = {
   titulo: "Embalaje profesional",
   texto:
     "Lo delicado viaja protegido. Si tu carga lo necesita, el embalaje profesional va en el presupuesto, con su coste aparte y por escrito.",
+  // Imagen de referencia generada con IA; sustitúyela por una foto propia cuando la tengas.
+  imagen: "/images/embalaje.jpg",
+  alt: "Dos operarios protegen una mesa con mantas de mudanza y un cuadro con film estirable",
 };
 
 export const pasos = [

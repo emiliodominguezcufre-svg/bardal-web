@@ -77,25 +77,6 @@ export function IlustracionEvento({ className }: P) {
   );
 }
 
-export function IlustracionEmbalaje({ className }: P) {
-  return (
-    <svg viewBox="0 0 480 360" className={className} role="img" aria-label="Ilustración de cajas y un mueble protegidos con embalaje profesional">
-      <rect width="480" height="360" rx="20" fill={C.suave} />
-      <rect y="290" width="480" height="70" fill={C.linea} />
-      <rect x="60" y="150" width="150" height="140" rx="6" fill="#d9c7a7" />
-      <rect x="60" y="150" width="150" height="24" fill="#c9b48f" />
-      <rect x="125" y="150" width="20" height="140" fill={C.menta} opacity="0.8" />
-      <rect x="230" y="200" width="100" height="90" rx="6" fill="#d9c7a7" />
-      <rect x="230" y="236" width="100" height="16" fill={C.menta} opacity="0.8" />
-      <rect x="350" y="90" width="80" height="200" rx="14" fill={C.marca} />
-      <path d="M350 130 H430 M350 170 H430 M350 210 H430 M350 250 H430" stroke={C.menta} strokeWidth="3" opacity="0.7" />
-      <rect x="350" y="90" width="80" height="200" rx="14" fill="none" stroke={C.oscuro} strokeWidth="3" />
-      <rect x="84" y="196" width="40" height="8" rx="4" fill={C.sec} opacity="0.6" />
-      <rect x="84" y="212" width="28" height="8" rx="4" fill={C.sec} opacity="0.6" />
-    </svg>
-  );
-}
-
 // Furgonetas: tres ilustraciones coherentes entre sí, de perfil.
 function Rueda({ x }: { x: number }) {
   return (

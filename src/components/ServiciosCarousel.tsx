@@ -111,7 +111,7 @@ export function ServiciosCarousel() {
                 </div>
                 <div className="relative aspect-[3/2] md:aspect-auto md:min-h-[360px]">
                   {s.imagen ? (
-                    <Image src={s.imagen} alt="" fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
+                    <Image src={s.imagen} alt={s.alt ?? ""} fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
                   ) : (
                     Ilus && <Ilus className="absolute inset-0 h-full w-full object-cover" />
                   )}

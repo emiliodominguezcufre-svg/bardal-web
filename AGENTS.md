@@ -37,6 +37,6 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 - Furgoneta 3.500 kg: sistema de carga trasero, medidas y modelo.
 - Logo horizontal `mark.png` (la insignia circular ya está en `public/brand/badge.png`).
 - Foto de portada (no se pudo descargar; hay un fondo de marca provisional).
-- Fotos reales de servicios y furgonetas (hay ilustraciones SVG provisionales).
+- Fotos reales de servicios, furgonetas y embalaje: las actuales son imágenes generadas con IA como referencia; sustituir por fotos propias de la flota (mismos nombres de archivo).
 - Dominio definitivo (`NEXT_PUBLIC_SITE_URL`).
 - Revisión de las páginas legales por la gestoría o un asesor.

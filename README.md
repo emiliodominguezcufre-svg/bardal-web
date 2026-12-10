@@ -48,8 +48,8 @@ El borrador de respuesta que llega en el correo interno se monta en `src/lib/ema
 - **Logos**: la insignia circular está en `public/brand/badge.png` (también genera el icono de la pestaña y la imagen para redes). Para cambiarla, sustituye ese archivo (PNG cuadrado con fondo transparente, 512 px).
 - **Foto de portada**: guarda la foto de la Serra de Tramuntana como `public/images/hero-tramuntana.jpg` (1920 px de ancho como máximo) y pon `portada.imagen.disponible = true`. Next.js genera AVIF/WebP automáticamente. El crédito aparece en el pie. Candidata: [Markus Voetter en Unsplash](https://unsplash.com/photos/silhouette-photo-of-mountain-f6FdIjVW5ow) (comprueba la licencia antes de usarla).
 - **Vídeo de portada**: guarda `public/video/hero.mp4` (corto, silenciado, comprimido) y pon `portada.video.disponible = true`. Usa la foto como póster y respeta "reducir movimiento".
-- **Fotos de servicios**: añade `imagen: "/images/yates.jpg"` (etc.) en `src/content/servicios.ts`.
-- **Fotos de furgonetas**: guarda `public/images/furgoneta-jumper.jpg`, `furgoneta-rampa.jpg` y `furgoneta-trasera.jpg` y pon `foto: true` en `src/content/furgonetas.ts`.
+- **Fotos de servicios, furgonetas y embalaje**: están en `public/images/` (`servicio-*.jpg`, `furgoneta-*.jpg`, `embalaje.jpg`). **Son imágenes de referencia generadas con IA**, no fotos de la flota. Para usar fotos propias, sustituye el archivo con el mismo nombre (JPG horizontal, unos 1600–1920 px de ancho) y revisa el texto `alt` en `src/content/`.
+- **Logo en las furgonetas**: la insignia redonda se superpone en la esquina de cada foto de `#furgonetas` (usa `public/brand/badge.png`).
 
 ## Configurar Resend
 

@@ -1,6 +1,6 @@
 import { embalaje, pasos, recurrentes } from "@/content/site";
 import { mensajesWhatsapp, whatsappUrl } from "@/lib/whatsapp";
-import { IlustracionEmbalaje } from "./Ilustraciones";
+import Image from "next/image";
 import { RecurrentesBoton } from "./RecurrentesBoton";
 import { WhatsappIcon } from "./Icons";
 
@@ -8,7 +8,9 @@ export function Embalaje() {
   return (
     <section id="embalaje" aria-labelledby="embalaje-titulo" className="bg-white py-20 sm:py-24">
       <div className="contenedor grid items-center gap-10 md:grid-cols-2 md:gap-16">
-        <IlustracionEmbalaje className="h-auto w-full rounded-2xl" />
+        <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
+          <Image src={embalaje.imagen} alt={embalaje.alt} fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
+        </div>
         <div>
           <h2 id="embalaje-titulo" className="text-3xl font-bold tracking-tight sm:text-4xl">
             {embalaje.titulo}

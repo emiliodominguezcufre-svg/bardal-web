@@ -7,9 +7,12 @@ export type Furgoneta = {
   nombre: string;
   uso: string;
   datos: { etiqueta: string; valor: string }[];
-  // Ruta preparada para la foto real. Mientras `foto` sea false se muestra una ilustración.
+  // Foto de la tarjeta. Mientras `foto` sea false se muestra una ilustración.
+  // Las fotos actuales son imágenes de referencia generadas con IA: sustitúyelas por fotos
+  // reales de la flota con el mismo nombre de archivo.
   imagen: string;
   foto: boolean;
+  alt: string;
   opcionFormulario: string;
 };
 
@@ -28,7 +31,8 @@ export const furgonetas: Furgoneta[] = [
       { etiqueta: "Carga máxima", valor: CONFIRMAR },
     ],
     imagen: "/images/furgoneta-jumper.jpg",
-    foto: false,
+    foto: true,
+    alt: "Furgoneta blanca de techo alto aparcada en el paseo marítimo de Palma",
     opcionFormulario: "Citroën Jumper",
   },
   {
@@ -40,7 +44,8 @@ export const furgonetas: Furgoneta[] = [
       { etiqueta: "Medidas y modelo", valor: CONFIRMAR },
     ],
     imagen: "/images/furgoneta-rampa.jpg",
-    foto: false,
+    foto: true,
+    alt: "Furgoneta blanca con las puertas traseras abiertas y la rampa de carga desplegada",
     opcionFormulario: "3.000 kg con rampa",
   },
   {
@@ -52,7 +57,8 @@ export const furgonetas: Furgoneta[] = [
       { etiqueta: "Sistema de carga, medidas y modelo", valor: CONFIRMAR },
     ],
     imagen: "/images/furgoneta-trasera.jpg",
-    foto: false,
+    foto: true,
+    alt: "Furgoneta blanca grande con las puertas traseras abiertas y muebles protegidos y sujetos con cinchas",
     opcionFormulario: "3.500 kg",
   },
 ];

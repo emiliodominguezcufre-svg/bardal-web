@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { logo } from "@/content/site";
 import { furgonetas, furgonetasIntro } from "@/content/furgonetas";
 import { IlustracionFurgoneta } from "./Ilustraciones";
 import { PedirPresupuestoLink } from "./PedirPresupuestoLink";
@@ -19,9 +20,14 @@ export function Furgonetas() {
             <li key={f.id} className="flex flex-col overflow-hidden rounded-2xl border border-linea bg-white">
               <div className="relative aspect-[12/7] border-b border-linea">
                 {f.foto ? (
-                  <Image src={f.imagen} alt={f.nombre} fill sizes="(min-width: 768px) 33vw, 100vw" className="object-cover" />
+                  <Image src={f.imagen} alt={f.alt} fill sizes="(min-width: 768px) 33vw, 100vw" className="object-cover" />
                 ) : (
                   <IlustracionFurgoneta tipo={f.id} className="absolute inset-0 h-full w-full" />
+                )}
+                {logo.disponible && (
+                  <span className="absolute bottom-3 right-3 rounded-full bg-white p-0.5 shadow-lg ring-2 ring-white/70">
+                    <Image src={logo.badge} alt="" width={64} height={64} className="h-14 w-14 rounded-full sm:h-16 sm:w-16" />
+                  </span>
                 )}
               </div>
               <div className="flex flex-1 flex-col p-6">
